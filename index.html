@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background shapes for premium look -->
+    <div class="background-animation">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="container">
+        <h2>Password Generator</h2>
+        
+        <div class="result-container">
+            <input type="text" id="result" placeholder="P4$5W0rD!" readonly>
+            <button class="btn" id="clipboard" title="Copy to clipboard">
+                <i class="far fa-clipboard"></i>
+            </button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label>Password Length (<span id="length-val">16</span>)</label>
+                <input type="range" id="length" min="4" max="32" value="16">
+            </div>
+            <div class="setting">
+                <label for="uppercase">Include Uppercase</label>
+                <label class="switch">
+                    <input type="checkbox" id="uppercase" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            <div class="setting">
+                <label for="lowercase">Include Lowercase</label>
+                <label class="switch">
+                    <input type="checkbox" id="lowercase" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            <div class="setting">
+                <label for="numbers">Include Numbers</label>
+                <label class="switch">
+                    <input type="checkbox" id="numbers" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            <div class="setting">
+                <label for="symbols">Include Symbols</label>
+                <label class="switch">
+                    <input type="checkbox" id="symbols" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </div>
+
+        <button class="btn-large" id="generate">Generate Password</button>
+    </div>
+
+    <!-- Toast notification for copying -->
+    <div id="toast" class="toast">Copied to clipboard!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
